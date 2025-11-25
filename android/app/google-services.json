@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "835035326110",
+    "project_id": "ecommerce-firebase-36729",
+    "storage_bucket": "ecommerce-firebase-36729.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:835035326110:android:5707cf269a1b968fedbd8f",
+        "android_client_info": {
+          "package_name": "com.todoApp.flutter_iti"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCz-Az0y2zpK_PzkgYbbZm2LrnR804DzAE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
